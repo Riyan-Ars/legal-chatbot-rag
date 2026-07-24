@@ -1,2 +1,14 @@
-# legal-chatbot-rag
-Fine-tuned Legal Chatbot using QLoRA, GRPO, and RAG for Dicoding PGABL Final Project
+# Legal Chatbot RAG
+
+Final Project Dicoding PGABL
+
+## Tech Stack
+
+- Qwen2.5-1.5B
+- Unsloth
+- QLoRA
+- GRPO
+- LangChain
+- FAISS
+- BM25
+- Gradio
